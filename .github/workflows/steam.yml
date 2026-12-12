@@ -1,0 +1,53 @@
+name: Steam
+
+# The Steam tile's data, refreshed every five minutes and committed here, so
+# that the site (forcenovas.dev) can read it straight from raw.githubusercontent
+# (CORS is open there) without rebuilding itself: Steam's profile XML has no
+# CORS headers of its own, and the site is static.
+#
+# Nothing here needs a key. The profile only has to be public. Set the
+# profile's vanity name (steamcommunity.com/id/<vanity>) or its 64-bit id as
+# a repository variable: Settings → Secrets and variables → Actions →
+# Variables → STEAM_VANITY. And turn on Settings → Actions → General →
+# Workflow permissions → Read and write permissions, so this can push.
+
+on:
+  schedule:
+    # every five minutes: the shortest GitHub allows. Runs are best effort,
+    # and can be late by a few minutes under load; the tile keeps the last
+    # good answer either way.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "steam"
+  cancel-in-progress: true
+
+jobs:
+  steam:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24.7.0
+      - name: Fetch Steam
+        env:
+          STEAM_VANITY: ${{ vars.STEAM_VANITY }}
+        run: node scripts/fetch-steam.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add steam.json
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "steam $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
