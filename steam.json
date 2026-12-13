@@ -1,10 +1,10 @@
 {
-	"fetchedAt": "2026-12-13T00:44:03.278Z",
+	"fetchedAt": "2026-12-13T02:25:15.383Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
-		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
+		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.akamai.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
 		"state": "offline",
 		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
@@ -17,8 +17,8 @@
 			"appId": 570,
 			"name": "Dota 2",
 			"url": "https://steamcommunity.com/app/570",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
 			"hours": 2508,
 			"hours2Weeks": 2.7
 		},
@@ -26,8 +26,8 @@
 			"appId": 4150720,
 			"name": "Drunken Goddess Reflux",
 			"url": "https://steamcommunity.com/app/4150720",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1796777147&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1796777147&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 1.2,
 			"hours2Weeks": 1.2
 		},
@@ -35,8 +35,8 @@
 			"appId": 365670,
 			"name": "Blender",
 			"url": "https://steamcommunity.com/app/365670",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F365670%2Fcapsule_184x69.jpg%3Ft%3D1794327213&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F365670%2F48733cd333eea6e40711a1b9c6dde32ffe363ced.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F365670%2Fcapsule_184x69.jpg%3Ft%3D1794327213&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F365670%2F48733cd333eea6e40711a1b9c6dde32ffe363ced.jpg&format=none&quality=80",
 			"hours": 16.4,
 			"hours2Weeks": 0.3
 		},
@@ -44,8 +44,8 @@
 			"appId": 1229490,
 			"name": "ULTRAKILL",
 			"url": "https://steamcommunity.com/app/1229490",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1229490%2Fcapsule_184x69.jpg%3Ft%3D1792046802&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1229490%2F665f952065f0512a2079efd77308e6a5af23dfd6.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1229490%2Fcapsule_184x69.jpg%3Ft%3D1792046802&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1229490%2F665f952065f0512a2079efd77308e6a5af23dfd6.jpg&format=none&quality=80",
 			"hours": 0.1,
 			"hours2Weeks": 0.1
 		}
