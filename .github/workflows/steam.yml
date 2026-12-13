@@ -16,7 +16,7 @@ on:
     # every five minutes: the shortest GitHub allows. Runs are best effort,
     # and can be late by a few minutes under load; the tile keeps the last
     # good answer either way.
-    - cron: "*/5 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
