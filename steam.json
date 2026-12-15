@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-15T15:42:09.626Z",
+	"fetchedAt": "2026-12-15T17:08:03.394Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
@@ -8,7 +8,7 @@
 		"state": "offline",
 		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 3.2,
+		"hours2Weeks": 3,
 		"private": false
 	},
 	"nowPlaying": null,
@@ -30,15 +30,6 @@
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
 			"hours": 2508,
 			"hours2Weeks": 1
-		},
-		{
-			"appId": 365670,
-			"name": "Blender",
-			"url": "https://steamcommunity.com/app/365670",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F365670%2Fcapsule_184x69.jpg%3Ft%3D1794327213&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F365670%2F48733cd333eea6e40711a1b9c6dde32ffe363ced.jpg&format=none&quality=80",
-			"hours": 16.4,
-			"hours2Weeks": 0.2
 		},
 		{
 			"appId": 1229490,
