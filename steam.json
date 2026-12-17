@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-17T12:49:56.386Z",
+	"fetchedAt": "2026-12-17T13:54:57.257Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
@@ -8,7 +8,7 @@
 		"state": "online",
 		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 2,
+		"hours2Weeks": 2.3,
 		"private": false
 	},
 	"nowPlaying": null,
@@ -21,6 +21,15 @@
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 1.9,
 			"hours2Weeks": 1.9
+		},
+		{
+			"appId": 5606670,
+			"name": "OVERCHESS Demo",
+			"url": "https://steamcommunity.com/app/5606670",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F5606670%2F5f772bebe56fa932562730c5da0086030b72898d%2Fcapsule_184x69.jpg%3Ft%3D1796993897&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F5606670%2Fa4c01ea2a7d44029a4eb06bda7ddddbfc41f9c49.jpg&format=none&quality=80",
+			"hours": 0.3,
+			"hours2Weeks": 0.3
 		},
 		{
 			"appId": 1229490,
