@@ -1,24 +1,17 @@
 {
-	"fetchedAt": "2026-12-20T06:48:52.212Z",
+	"fetchedAt": "2026-12-20T07:47:58.400Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "in-game",
-		"stateMessage": "In-Game<br/>NEEDY STREAMER OVERLOAD",
+		"state": "online",
+		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 2.5,
+		"hours2Weeks": 2.6,
 		"private": false
 	},
-	"nowPlaying": {
-		"appId": null,
-		"name": "NEEDY STREAMER OVERLOAD",
-		"url": "https://store.steampowered.com/search/?term=NEEDY%20STREAMER%20OVERLOAD",
-		"image": null,
-		"icon": null,
-		"cover": null
-	},
+	"nowPlaying": null,
 	"recent": [
 		{
 			"appId": 4150720,
@@ -44,6 +37,15 @@
 			"url": "https://steamcommunity.com/app/1229490",
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1229490%2Fcapsule_184x69.jpg%3Ft%3D1797378517&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1229490%2F665f952065f0512a2079efd77308e6a5af23dfd6.jpg&format=none&quality=80",
+			"hours": 0.1,
+			"hours2Weeks": 0.1
+		},
+		{
+			"appId": 1451940,
+			"name": "NEEDY STREAMER OVERLOAD",
+			"url": "https://steamcommunity.com/app/1451940",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1451940%2Fcapsule_184x69.jpg%3Ft%3D1762834234&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1451940%2F2d9e7f71e6372b3f8b4a7a2a9f1fcfdbd28061c1.jpg&format=none&quality=80",
 			"hours": 0.1,
 			"hours2Weeks": 0.1
 		}
