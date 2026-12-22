@@ -1,17 +1,24 @@
 {
-	"fetchedAt": "2026-12-22T12:27:16.250Z",
+	"fetchedAt": "2026-12-22T13:37:09.511Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "offline",
-		"stateMessage": "Offline",
+		"state": "in-game",
+		"stateMessage": "In-Game<br/>Heavy Rain",
 		"memberSince": "September 25, 2022",
 		"hours2Weeks": 2.6,
 		"private": false
 	},
-	"nowPlaying": null,
+	"nowPlaying": {
+		"appId": null,
+		"name": "Heavy Rain",
+		"url": "https://store.steampowered.com/search/?term=Heavy%20Rain",
+		"image": null,
+		"icon": null,
+		"cover": null
+	},
 	"recent": [
 		{
 			"appId": 4150720,
