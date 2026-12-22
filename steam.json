@@ -1,24 +1,17 @@
 {
-	"fetchedAt": "2026-12-22T13:37:09.511Z",
+	"fetchedAt": "2026-12-22T14:31:11.459Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "in-game",
-		"stateMessage": "In-Game<br/>Heavy Rain",
+		"state": "online",
+		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 2.6,
+		"hours2Weeks": 3.2,
 		"private": false
 	},
-	"nowPlaying": {
-		"appId": null,
-		"name": "Heavy Rain",
-		"url": "https://store.steampowered.com/search/?term=Heavy%20Rain",
-		"image": null,
-		"icon": null,
-		"cover": null
-	},
+	"nowPlaying": null,
 	"recent": [
 		{
 			"appId": 4150720,
@@ -28,6 +21,15 @@
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 1.9,
 			"hours2Weeks": 1.9
+		},
+		{
+			"appId": 960910,
+			"name": "Heavy Rain",
+			"url": "https://steamcommunity.com/app/960910",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Fcapsule_184x69.jpg%3Ft%3D1675271942&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
+			"hours": 0.6,
+			"hours2Weeks": 0.6
 		},
 		{
 			"appId": 5606670,
