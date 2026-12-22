@@ -1,12 +1,12 @@
 {
-	"fetchedAt": "2026-12-22T16:31:51.945Z",
+	"fetchedAt": "2026-12-22T19:16:49.904Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "online",
-		"stateMessage": "Online",
+		"state": "offline",
+		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
 		"hours2Weeks": 3.6,
 		"private": false
