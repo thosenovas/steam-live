@@ -1,24 +1,17 @@
 {
-	"fetchedAt": "2026-12-23T17:20:56.778Z",
+	"fetchedAt": "2026-12-23T18:13:35.152Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "in-game",
-		"stateMessage": "In-Game<br/>Heavy Rain",
+		"state": "online",
+		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 4,
+		"hours2Weeks": 4.1,
 		"private": false
 	},
-	"nowPlaying": {
-		"appId": 960910,
-		"name": "Heavy Rain",
-		"url": "https://steamcommunity.com/app/960910",
-		"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Fcapsule_184x69.jpg%3Ft%3D1675271942&format=none&quality=90",
-		"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
-		"cover": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Flibrary_600x900.jpg&format=none&quality=85"
-	},
+	"nowPlaying": null,
 	"recent": [
 		{
 			"appId": 4150720,
@@ -35,8 +28,8 @@
 			"url": "https://steamcommunity.com/app/960910",
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Fcapsule_184x69.jpg%3Ft%3D1675271942&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
-			"hours": 1.1,
-			"hours2Weeks": 1.1
+			"hours": 1.2,
+			"hours2Weeks": 1.2
 		},
 		{
 			"appId": 5606670,
