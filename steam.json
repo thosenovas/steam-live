@@ -1,12 +1,12 @@
 {
-	"fetchedAt": "2026-12-25T14:03:19.297Z",
+	"fetchedAt": "2026-12-25T14:57:18.847Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
-		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.akamai.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "online",
-		"stateMessage": "Online",
+		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
+		"state": "offline",
+		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
 		"hours2Weeks": 4.1,
 		"private": false
@@ -17,8 +17,8 @@
 			"appId": 4150720,
 			"name": "Drunken Goddess Reflux",
 			"url": "https://steamcommunity.com/app/4150720",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 1.9,
 			"hours2Weeks": 1.9
 		},
@@ -26,8 +26,8 @@
 			"appId": 960910,
 			"name": "Heavy Rain",
 			"url": "https://steamcommunity.com/app/960910",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Fcapsule_184x69.jpg%3Ft%3D1675271942&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F960910%2Fcapsule_184x69.jpg%3Ft%3D1675271942&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
 			"hours": 1.2,
 			"hours2Weeks": 1.2
 		},
@@ -35,8 +35,8 @@
 			"appId": 5606670,
 			"name": "OVERCHESS Demo",
 			"url": "https://steamcommunity.com/app/5606670",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F5606670%2Fd8c0c8378eeaa777785df5b7f47b976cdac1a90f%2Fcapsule_184x69.jpg%3Ft%3D1797976511&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F5606670%2Fa4c01ea2a7d44029a4eb06bda7ddddbfc41f9c49.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F5606670%2Fd8c0c8378eeaa777785df5b7f47b976cdac1a90f%2Fcapsule_184x69.jpg%3Ft%3D1797976511&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F5606670%2Fa4c01ea2a7d44029a4eb06bda7ddddbfc41f9c49.jpg&format=none&quality=80",
 			"hours": 0.5,
 			"hours2Weeks": 0.5
 		},
@@ -44,8 +44,8 @@
 			"appId": 365670,
 			"name": "Blender",
 			"url": "https://steamcommunity.com/app/365670",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F365670%2Fcapsule_184x69.jpg%3Ft%3D1794327213&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F365670%2F48733cd333eea6e40711a1b9c6dde32ffe363ced.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F365670%2Fcapsule_184x69.jpg%3Ft%3D1794327213&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F365670%2F48733cd333eea6e40711a1b9c6dde32ffe363ced.jpg&format=none&quality=80",
 			"hours": 16.8,
 			"hours2Weeks": 0.4
 		},
@@ -53,8 +53,8 @@
 			"appId": 1451940,
 			"name": "NEEDY STREAMER OVERLOAD",
 			"url": "https://steamcommunity.com/app/1451940",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1451940%2Fcapsule_184x69.jpg%3Ft%3D1762834234&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1451940%2F2d9e7f71e6372b3f8b4a7a2a9f1fcfdbd28061c1.jpg&format=none&quality=80",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1451940%2Fcapsule_184x69.jpg%3Ft%3D1762834234&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1451940%2F2d9e7f71e6372b3f8b4a7a2a9f1fcfdbd28061c1.jpg&format=none&quality=80",
 			"hours": 0.1,
 			"hours2Weeks": 0.1
 		}
