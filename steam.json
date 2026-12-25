@@ -1,24 +1,17 @@
 {
-	"fetchedAt": "2026-12-25T18:43:13.788Z",
+	"fetchedAt": "2026-12-25T19:30:16.710Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.akamai.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "in-game",
-		"stateMessage": "In-Game<br/>Drunken Goddess Reflux",
+		"state": "online",
+		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 4.1,
+		"hours2Weeks": 4.9,
 		"private": false
 	},
-	"nowPlaying": {
-		"appId": 4150720,
-		"name": "Drunken Goddess Reflux",
-		"url": "https://steamcommunity.com/app/4150720",
-		"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
-		"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
-		"cover": null
-	},
+	"nowPlaying": null,
 	"recent": [
 		{
 			"appId": 4150720,
@@ -26,8 +19,8 @@
 			"url": "https://steamcommunity.com/app/4150720",
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.akamai.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
-			"hours": 1.9,
-			"hours2Weeks": 1.9
+			"hours": 2.7,
+			"hours2Weeks": 2.7
 		},
 		{
 			"appId": 960910,
