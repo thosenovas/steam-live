@@ -1,14 +1,14 @@
 {
-	"fetchedAt": "2026-12-26T14:17:05.014Z",
+	"fetchedAt": "2026-12-26T16:33:40.608Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "offline",
-		"stateMessage": "Offline",
+		"state": "online",
+		"stateMessage": "Online",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 5.300000000000001,
+		"hours2Weeks": 5,
 		"private": false
 	},
 	"nowPlaying": null,
@@ -20,7 +20,16 @@
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 2.7,
-			"hours2Weeks": 2.2
+			"hours2Weeks": 1.6
+		},
+		{
+			"appId": 1840,
+			"name": "Source Filmmaker",
+			"url": "https://steamcommunity.com/app/1840",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1840%2Fcapsule_184x69.jpg%3Ft%3D1677267197&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1840%2Fa2ac9b9bfd3f560f48d184c90f4e6baaaa4bd92a.jpg&format=none&quality=80",
+			"hours": 62,
+			"hours2Weeks": 1.2
 		},
 		{
 			"appId": 960910,
@@ -30,15 +39,6 @@
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F960910%2Fddc1b819a9c00d9642d290fc521e48d708af7329.jpg&format=none&quality=80",
 			"hours": 1.2,
 			"hours2Weeks": 1.2
-		},
-		{
-			"appId": 1840,
-			"name": "Source Filmmaker",
-			"url": "https://steamcommunity.com/app/1840",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1840%2Fcapsule_184x69.jpg%3Ft%3D1677267197&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1840%2Fa2ac9b9bfd3f560f48d184c90f4e6baaaa4bd92a.jpg&format=none&quality=80",
-			"hours": 61,
-			"hours2Weeks": 0.9
 		},
 		{
 			"appId": 5606670,
