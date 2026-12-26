@@ -1,24 +1,17 @@
 {
-	"fetchedAt": "2026-12-26T11:52:33.947Z",
+	"fetchedAt": "2026-12-26T12:42:59.493Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "in-game",
-		"stateMessage": "In-Game<br/>Source Filmmaker",
+		"state": "offline",
+		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 5.7,
+		"hours2Weeks": 5.800000000000001,
 		"private": false
 	},
-	"nowPlaying": {
-		"appId": 1840,
-		"name": "Source Filmmaker",
-		"url": "https://steamcommunity.com/app/1840",
-		"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1840%2Fcapsule_184x69.jpg%3Ft%3D1677267197&format=none&quality=90",
-		"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1840%2Fa2ac9b9bfd3f560f48d184c90f4e6baaaa4bd92a.jpg&format=none&quality=80",
-		"cover": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1840%2Flibrary_600x900.jpg&format=none&quality=85"
-	},
+	"nowPlaying": null,
 	"recent": [
 		{
 			"appId": 4150720,
@@ -45,7 +38,7 @@
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F1840%2Fcapsule_184x69.jpg%3Ft%3D1677267197&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F1840%2Fa2ac9b9bfd3f560f48d184c90f4e6baaaa4bd92a.jpg&format=none&quality=80",
 			"hours": 61,
-			"hours2Weeks": 0.8
+			"hours2Weeks": 0.9
 		},
 		{
 			"appId": 5606670,
