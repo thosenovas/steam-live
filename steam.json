@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-27T13:56:12.746Z",
+	"fetchedAt": "2026-12-27T14:33:02.720Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
@@ -8,7 +8,7 @@
 		"state": "offline",
 		"stateMessage": "Offline",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 4.3999999999999995,
+		"hours2Weeks": 4.2,
 		"private": false
 	},
 	"nowPlaying": null,
@@ -38,7 +38,7 @@
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F4150720%2F91de414170ea29202f38dbd457daa8616b779518%2Fcapsule_184x69.jpg%3Ft%3D1797536596&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 2.7,
-			"hours2Weeks": 1
+			"hours2Weeks": 0.8
 		},
 		{
 			"appId": 5606670,
