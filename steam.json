@@ -1,18 +1,34 @@
 {
-	"fetchedAt": "2026-12-28T13:41:03.077Z",
+	"fetchedAt": "2026-12-28T17:30:09.605Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "offline",
-		"stateMessage": "Offline",
+		"state": "in-game",
+		"stateMessage": "In-Game<br/>Dota 2",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 4.800000000000001,
+		"hours2Weeks": 5.3,
 		"private": false
 	},
-	"nowPlaying": null,
+	"nowPlaying": {
+		"appId": 570,
+		"name": "Dota 2",
+		"url": "https://steamcommunity.com/app/570",
+		"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
+		"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
+		"cover": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Flibrary_600x900.jpg&format=none&quality=85"
+	},
 	"recent": [
+		{
+			"appId": 570,
+			"name": "Dota 2",
+			"url": "https://steamcommunity.com/app/570",
+			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
+			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
+			"hours": 2509,
+			"hours2Weeks": 1.2
+		},
 		{
 			"appId": 1840,
 			"name": "Source Filmmaker",
@@ -39,15 +55,6 @@
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F4150720%2F304949b6288f749f7902203dd4b67a058766e60e.jpg&format=none&quality=80",
 			"hours": 2.7,
 			"hours2Weeks": 0.8
-		},
-		{
-			"appId": 570,
-			"name": "Dota 2",
-			"url": "https://steamcommunity.com/app/570",
-			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
-			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
-			"hours": 2508,
-			"hours2Weeks": 0.7
 		},
 		{
 			"appId": 5606670,
