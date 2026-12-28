@@ -1,17 +1,24 @@
 {
-	"fetchedAt": "2026-12-28T09:23:17.206Z",
+	"fetchedAt": "2026-12-28T11:20:19.088Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
 		"url": "https://steamcommunity.com/profiles/76561199401549352",
 		"avatar": "https://wsrv.nl/?url=https%3A%2F%2Favatars.fastly.steamstatic.com%2F68a47fcb4e98f796c3f967bfd133a94c345a29c4_full.jpg&format=none&quality=80",
-		"state": "online",
-		"stateMessage": "Online",
+		"state": "in-game",
+		"stateMessage": "In-Game<br/>Dota 2",
 		"memberSince": "September 25, 2022",
 		"hours2Weeks": 4.2,
 		"private": false
 	},
-	"nowPlaying": null,
+	"nowPlaying": {
+		"appId": null,
+		"name": "Dota 2",
+		"url": "https://store.steampowered.com/search/?term=Dota%202",
+		"image": null,
+		"icon": null,
+		"cover": null
+	},
 	"recent": [
 		{
 			"appId": 1840,
