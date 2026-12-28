@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-28T17:30:09.605Z",
+	"fetchedAt": "2026-12-28T18:17:39.962Z",
 	"profile": {
 		"id64": "76561199401549352",
 		"name": "spaceone",
@@ -8,7 +8,7 @@
 		"state": "in-game",
 		"stateMessage": "In-Game<br/>Dota 2",
 		"memberSince": "September 25, 2022",
-		"hours2Weeks": 5.3,
+		"hours2Weeks": 5.9,
 		"private": false
 	},
 	"nowPlaying": {
@@ -26,8 +26,8 @@
 			"url": "https://steamcommunity.com/app/570",
 			"image": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F570%2Fcapsule_184x69.jpg%3Ft%3D1796860592&format=none&quality=90",
 			"icon": "https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fcommunity_assets%2Fimages%2Fapps%2F570%2F48eb825bb93787945065b460bdc109e395384ebf.jpg&format=none&quality=80",
-			"hours": 2509,
-			"hours2Weeks": 1.2
+			"hours": 2510,
+			"hours2Weeks": 1.8
 		},
 		{
 			"appId": 1840,
